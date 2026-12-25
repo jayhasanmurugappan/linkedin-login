@@ -52,7 +52,7 @@ jobs:
           cp callback.html callback.js index.html style.css _site/
           sed "s|__LINKEDIN_CLIENT_ID__|${LINKEDIN_CLIENT_ID}|g" index.js > _site/index.js
 
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
 
